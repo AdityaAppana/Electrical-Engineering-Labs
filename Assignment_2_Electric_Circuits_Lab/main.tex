@@ -1,0 +1,138 @@
+\documentclass[12pt]{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{mathtools}
+\usepackage{amsmath}
+\usepackage{gvv-book}
+\usepackage{gvv}
+\usepackage{multicol}
+
+\title{\textbf{Electric Circuits Lab - Assignment 2 \\ Aditya Appana and Shreyas Goud Burra}}
+\author{\textbf{EE25BTECH11004 and EE25BTECH11051}}
+\date{January 29th, 2025}
+\begin{document}
+
+\maketitle
+
+Objective:
+To study the time-domain response of an RC circuit for step, pulse, and square-wave inputs and
+correlate experimental results with hand calculations and simulations.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{IMG_2396.jpeg}
+    \caption{Setup}
+    \label{fig:placeholder}
+\end{figure}
+
+\begin{itemize}
+    \item Capacitance: $1\mu F$
+    \item Resistance: $820\Omega$
+    \item Amplitude of Step Input: 5V 
+\end{itemize}
+
+
+\section{Part A: Step Input (Single Event)}\begin{enumerate}
+
+\item Apply a step input to the RC circuit.
+\item Capture charging and discharging waveforms.
+\item Extract time constant from measurement.
+\item Verify using hand calculations and simulation.
+\end{enumerate}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{IMG_2400.jpeg}
+    \caption{Charging Waveform}
+    \label{fig:placeholder}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{IMG_2401.jpeg}
+    \caption{Discharging Waveform}
+    \label{fig:placeholder}
+\end{figure}
+\subsection{Hand Calculations}
+From Figure1, it can be seen that the potential difference across the capacitor hits 2V at approximately $400\mu s$. Using the formula for the voltage across the capacitor: \large{$$V_{capacitor} = V_{source}(1- e^{-\frac{t}{\tau}})$$}\\
+\normalsize
+Plugging in the values:
+\large{$$2 = 5(1- e^{-\frac{400\times 10^{-6}}\tau})$$}\\
+\normalsize
+We get $\tau \approx 782 s$, which is in close agreement with our actual $\tau = 820 s$ .
+\subsection{Spice Simulation}
+
+\section{Part B: Pulse Input (Single Event)}
+The pulse input used has amplitude 5V.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{IMG_2403.jpeg}
+    \caption{Duty Cycle = $50\%$}
+    \label{fig:placeholder}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{IMG_2405.jpeg}
+    \caption{Duty Cycle = $20\%$}
+    \label{fig:placeholder}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{IMG_2406.jpeg}
+    \caption{Duty Cycle = $80\%$}
+    \label{fig:placeholder}
+\end{figure}
+\subsection{Hand Calculations}
+\subsection{Spice Simulation}
+
+\section{Part C: Square-Wave Input (Transient and Steady-State)}
+\subsection{Case 1: RC$ >> $T}
+A square input of amplitude 2.5V and time period $50 \mu s$ is applied to the circuit. 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{IMG_2410.jpeg}
+    \caption{Transient Analysis}
+    \label{fig:placeholder}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{IMG_2411.jpeg}
+    \caption{Steady State Analysis}
+    \label{fig:placeholder}
+\end{figure}
+
+\subsection{Case 2: RC$\approx$T}
+A square input of amplitude 2.5V and time period $820 \mu s$ is applied to the circuit. 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{IMG_2409.jpeg}
+    \caption{Transient Analysis}
+    \label{fig:placeholder}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{IMG_2408.jpeg}
+    \caption{Steady State Analysis}
+    \label{fig:placeholder}
+\end{figure}
+
+\subsection{Case 3: RC$<<$T}
+A square input of amplitude 2.5V and time period $420ms$ is applied to the circuit. 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{IMG_2413.jpeg}
+    \caption{Transient Analysis}
+    \label{fig:placeholder}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{IMG_2414.jpeg}
+    \caption{Steady State Analysis}
+    \label{fig:placeholder}
+\end{figure}
+
+\end{document}
