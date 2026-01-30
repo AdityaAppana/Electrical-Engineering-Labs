@@ -1,0 +1,336 @@
+\documentclass[12pt]{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{mathtools}
+\usepackage{amsmath}
+\usepackage{gvv-book}
+\usepackage{gvv}
+\usepackage{multicol}
+
+\title{\textbf{Electric Circuits Lab - Assignment 1 \\ Aditya Appana and Shreyas Goud Burra}}
+\author{\textbf{EE25BTECH11004 and EE25BTECH11051}}
+\date{January 17th, 2025}
+\begin{document}
+
+\maketitle
+
+
+\begin{enumerate}
+\item Explain the basic functions of an Arbitrary
+Function Generator (AFG). What parameters can be controlled?\\
+
+\begin{figure}[h]
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.4\linewidth]{Screenshot 2026-01-17 at 9.13.30 PM.png}
+    \caption{Controlling Frequency}
+    \label{fig:placeholder}
+\end{subfigure}
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.4\linewidth]{Screenshot 2026-01-17 at 9.14.23 PM.png}
+    \caption{Controlling Phase}
+    \label{fig:placeholder}
+\end{subfigure}
+\end{figure}
+
+The AFG is used to generate an electrical signal / waveform of desired parameters. We can control the frequency, phase angle, amplitude, and offset of the signal. If we are using pulse signals, we can control the duty cycle and number of pulses generated as well.
+
+\item What are V/div and Time/div in a Digital Storage Oscilloscope (DSO)? Why are they important?\\
+
+\begin{figure}[h]
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.4\linewidth]{Screenshot 2026-01-17 at 9.20.39 PM.png}
+    \caption{V/div of CH-1 is 100V/div}
+    \label{fig:placeholder}
+\end{subfigure}
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.4\linewidth]{Screenshot 2026-01-17 at 9.20.47 PM.png}
+    \caption{V/div of CH-1 is 50V/div}}
+    \label{fig:placeholder}
+\end{subfigure}
+\end{figure}
+
+V/div refers to the unit of the scale along the y-axis of the DSO. The voltage of the signal is plotted along the y-axis, hence the scale's unit is V/div. Time/div refers to the unit of the scale along the x-axis. When we are operating in the time domain, time is measured along the x-axis, therefore the scale's unit is time/div.
+
+\item Define phase difference between two
+sinusoidal signals. How can it be measured using time-domain analysis?\\
+
+Phase difference refers to by how much a particular signal leads or lags another signal. It is the angular gap between the two signals, and it is measured in degrees or radians.
+It can be measured by \begin{enumerate}
+    \item Clicking the \textit{Measure} button in the navigation category
+    \item Selecting \textit{Phase}, and then selecting CH1-CH2 in the drop down menu.
+\end{enumerate}
+
+The phase difference between the two signals provided by inputs 1 and 2 will be shown on the screen.
+\begin{figure}[h]
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.4\linewidth]{Screenshot 2026-01-17 at 9.28.06 PM.png}
+    \caption{Measurement Menu}
+    \label{fig:placeholder}
+\end{subfigure}
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.4\linewidth]{Screenshot 2026-01-17 at 9.28.27 PM.png}
+    \caption{Difference set to 0\degree by FG}}
+    \label{fig:placeholder}
+\end{subfigure}
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.4\linewidth]{Screenshot 2026-01-17 at 9.28.12 PM.png}
+    \caption{Phase difference observed to be 0\degree}
+    \label{fig:placeholder}
+\end{subfigure}
+
+\end{figure}
+
+
+
+\item What is XY mode in a DSO? How is it different from time-domain mode?
+
+XY mode is used to plot Channel-1's voltage along x-axis and Channel-2's voltage along the y-axis, instead of the regular way of plotting time along x-axis and channel voltage along the y-axis.
+\begin{figure}[h]
+
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.4\linewidth]{Screenshot 2026-01-17 at 9.28.12 PM.png}
+    \caption{Time-Domain Mode}
+    \label{fig:placeholder}
+\end{subfigure}
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.4\linewidth]{Screenshot 2026-01-17 at 9.35.58 PM.png}
+    \caption{XY - Mode}
+    \label{fig:placeholder}
+\end{subfigure}
+\end{figure}
+
+\item Draw and explain Lissajous figures for
+\begin{enumerate}
+    \item 0° phase difference
+    \item 90° phase difference.
+\end{enumerate}
+
+\begin{enumerate}
+    \item When a 0\degree phase difference is applied between the sinusoidal signals of CH-1 and CH-2, we get a straight line curve. As,
+    $$x = A_1\sin{\omega t}, y = A_2\sin{wt} \implies x = \frac{A_1}{A_2}y$$
+    Since the amplitude of both the signals here is the same, we get the curve 
+    $$x = y$$
+
+    \item Whan a 90\degree phase difference is applied between the sinusoidal signals of CH-1 and CH-2, we get an ellipse as our curve. As,
+    $$x = A_1\sin{\omega t +\frac{\pi}{2}} = A_1\cos{\omega t}, y = A_2\sin{\omega t}$$
+    $$\implies \brak{\frac{x}{A_1}}^2 + \brak{\frac{y}{A_2}}^2 = 1$$
+    Since the amplitude of both the signals here is the same, we get the circle 
+    $$x^2+y^2=1$$
+    
+\end{enumerate}
+
+\begin{figure}[h]
+
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.4\linewidth]{Screenshot 2026-01-06 at 9.55.04 PM.png}
+    \caption{0\degree phase difference}
+    \label{fig:placeholder}
+\end{subfigure}
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.4\linewidth]{Screenshot 2026-01-07 at 2.02.07 PM.png}
+    \caption{90\degree phase difference}
+    \label{fig:placeholder}
+\end{subfigure}
+\end{figure}
+
+\item Explain how Lissajous figures are used
+to determine frequency ratio.
+
+We can use Lissajous figures to determine the frequency ratio between the two signals with the use of "The Tangency Method".
+
+\textbf{The Tangency Method}
+
+The frequency ratio is calculated from the resulting stationary pattern by counting 'tangencies' (the number of points where the pattern touches a horizontal or vertical boundary). and finding the ratio between the number of horizontal tangencies and the number of vertical tangencies.
+
+$$\frac{f_v}{f_h} = \frac{\text{Number of horizontal tangencies}}{\text{Number of vertical tangencies}}$$
+
+\item Mention two practical applications of Lissajous figures.
+
+Given below are two practical applications of Lissajous figures.
+
+\begin{enumerate}
+    \item \textbf{High Precision}\\
+        They can detect even the slightest frequency or phase difference (The pattern will change or appear to rotate respectively).
+    \item \textbf{Calibration}\\
+        They are used to calibrate an unknown signal to a highly stable standard reference signal with high accuracy.
+    
+\end{enumerate}
+\item Explain:
+different triggering modes available in a DSO (edge, level, pulse, etc.). How
+are triggers used to capture single-shot or non-repetitive events?
+
+\textbf{Common Triggering Modes}
+\begin{itemize}
+    \item \textbf{Edge:} Triggers when the signal crosses a specific voltage level.
+    \item \textbf{Pulse Width:} Triggers based on the duration of a pulse (e.g., $< 10\mu s$).
+    \item \textbf{Level:} Triggers when a signal reaches a certain voltage and sustains that voltage.
+    \item \textbf{Runt:} Triggers on pulses that fail to reach a full logic high.
+    \item \textbf{Timeout:} Triggers when a signal remains idle for a set period.
+\end{itemize}
+
+\textbf{Capturing Single Shot Events}
+\begin{enumerate}
+    \item \textbf{Single Mode:} The scope arms the trigger and waits. Once the condition is met, it captures a single record and stops, preventing the data from being overwritten.
+    \item \textbf{Normal Mode:} Unlike \textit{Auto}, the display only updates when the trigger condition is met.
+    \item \textbf{Pre-triggering:} DSOs allow the user to view data \textit{before} the trigger event. By adjusting the horizontal position, the user can see the causal factors leading up to a system failure or pulse.
+  \begin{figure}[h]
+
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.6\linewidth]{Screenshot 2026-01-17 at 9.48.48 PM.png}
+    \caption{Generating the pulse}
+    \label{fig:placeholder}
+\end{subfigure}
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.6\linewidth]{Screenshot 2026-01-17 at 9.51.45 PM.png}
+    \caption{Setting a trigger and capturing the pulse}
+    \label{fig:placeholder}
+\end{subfigure}
+\end{figure}
+
+\end{enumerate}
+\end{enumerate}
+
+\newpage
+ 
+
+\begin{figure}[h]
+
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.6\linewidth]{WhatsApp Image 2026-01-06 at 5.19.06 PM.jpeg}
+    \caption{Figure as seen on DSO}
+    \label{fig:placeholder}
+\end{subfigure}
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.6\linewidth]{pic1.png}
+    \caption{Python Generated Figure}
+    \label{fig:placeholder}
+\end{subfigure}
+\end{figure}
+
+\begin{figure}[h]
+
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.6\linewidth]{pic3real.jpeg}
+    \caption{Figure as seen on DSO}
+    \label{fig:placeholder}
+\end{subfigure}
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.6\linewidth]{pic3.png}
+    \caption{Python Generated Figure}
+    \label{fig:placeholder}
+\end{subfigure}
+\end{figure}
+
+\begin{figure}[h]
+
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.6\linewidth]{pic4real.jpeg}
+    \caption{Figure as seen on DSO}
+    \label{fig:placeholder}
+\end{subfigure}
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.6\linewidth]{pic4.png}
+    \caption{Python Generated Figure}
+    \label{fig:placeholder}
+\end{subfigure}
+\end{figure}
+
+\begin{figure}[h]
+
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.6\linewidth]{pic5real.jpeg}
+    \caption{Figure as seen on DSO}
+    \label{fig:placeholder}
+\end{subfigure}
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.6\linewidth]{pic5.png}
+    \caption{Python Generated Figure}
+    \label{fig:placeholder}
+\end{subfigure}
+\end{figure}
+
+\begin{figure}[h]
+
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.6\linewidth]{pic6new.jpeg}
+    \caption{Figure as seen on DSO}
+    \label{fig:placeholder}
+\end{subfigure}
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.6\linewidth]{pic6.png}
+    \caption{Python Generated Figure}
+    \label{fig:placeholder}
+\end{subfigure}
+\end{figure}
+
+\begin{figure}[h]
+
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.6\linewidth]{pic5real.png}
+    \caption{Figure as seen on DSO}
+    \label{fig:placeholder}
+\end{subfigure}
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.6\linewidth]{pic5nxt.png}
+    \caption{Python Generated Figure}
+    \label{fig:placeholder}
+\end{subfigure}
+\end{figure}
+\newpage 
+ 
+\begin{figure}[h]
+
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.6\linewidth]{pic6real.png}
+    \caption{Figure as seen on DSO}
+    \label{fig:placeholder}
+\end{subfigure}
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.6\linewidth]{pic6nxt.png}
+    \caption{Python Generated Figure}
+    \label{fig:placeholder}
+\end{subfigure}
+\end{figure}
+
+\begin{figure}[h]
+
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.6\linewidth]{pic7real.png}
+    \caption{Figure as seen on DSO}
+    \label{fig:placeholder}
+\end{subfigure}
+\begin{subfigure}
+    \centering
+    \includegraphics[width=0.6\linewidth]{pic7nxt.png}
+    \caption{Python Generated Figure}
+    \label{fig:placeholder}
+\end{subfigure}
+\end{figure}
+\end{document}
