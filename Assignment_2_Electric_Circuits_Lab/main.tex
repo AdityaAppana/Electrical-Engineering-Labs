@@ -97,10 +97,10 @@ The pulse input used has amplitude 5V.
 
 We see that the voltage across the capacitor reaches around 1.9V at around $400\mu s$. The formula tells us that at $400\mu s$, \large{$$2 = 5(1- e^{-\frac{400\times 10^{-6}}\tau}) = 1.93V$$}\\
 \normalsize
-This is in close agreement to the corresponding voltage as seen on the oscilloscope.
+This is in close agreement to the corresponding voltage seen on the oscilloscope.\\
 During the discharging cycle, at approximately $800\mu s$, \large{$$2 = 5(1- e^{-\frac{490\times 10^{-6}}\tau})(e^{-\frac{320\times 10^{-6}}{\tau}}) = 1.52V$$}\\
 \normalsize
-This is in close agreement to the approximately 1.42V as seen on the oscilloscope.
+This is in close agreement to the approximately 1.42V seen on the oscilloscope.
 
 \begin{figure}[H]
     \centering
@@ -109,14 +109,29 @@ This is in close agreement to the approximately 1.42V as seen on the oscilloscop
     \label{fig:placeholder}
 \end{figure}
 
+We see that the voltage across the capacitor reaches around 0.5V at around $80\mu s$. The formula tells us that at $80\mu s$, \large{$$2 = 5(1- e^{-\frac{80\times 10^{-6}}\tau}) = 0.46V$$}\\
+\normalsize
+This is in close agreement to the corresponding voltage seen on the oscilloscope.\\
+During the discharging cycle, at approximately $800\mu s$, \large{$$2 = 5(1- e^{-\frac{200\times 10^{-6}}\tau})(e^{-\frac{600\times 10^{-6}}{\tau}}) = 0.52V$$}\\
+\normalsize
+This is in close agreement to the approximately 0.5V seen on the oscilloscope.
+
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.5\linewidth]{IMG_2406.jpeg}
     \caption{Duty Cycle = $80\%$}
     \label{fig:placeholder}
 \end{figure}
-\subsection{Spice Simulation}
 
+We see that the voltage across the capacitor reaches around 1.97V at around $400\mu s$. The formula tells us that at $400\mu s$, \large{$$2 = 5(1- e^{-\frac{400m\times 10^{-6}}\tau}) = 1.93V$$}\\
+\normalsize
+This is in close agreement to the corresponding voltage seen on the oscilloscope.\\
+During the discharging cycle, at approximately $720\mu s$, \large{$$2 = 5(1- e^{-\frac{800\times 10^{-6}}\tau})(e^{-\frac{320\times 10^{-6}}{\tau}}) = 2.10V$$}\\
+\normalsize
+This is in close agreement to the approximately 2.0V seen on the oscilloscope.
+
+Our observations align with the calculations.
+\subsection{Spice Simulation}
 \section{Part C: Square-Wave Input (Transient and Steady-State)}
 \subsection{Case 1: RC$ >> $T}
 A square input of amplitude 2.5V and time period $50 \mu s$ is applied to the circuit. 
