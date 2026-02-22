@@ -35,7 +35,7 @@ correlate experimental results with hand calculations and simulations.
 \node [font=\normalsize, rotate around={90:(0,0)}] at (8,12.25) {CH2};
 \node [font=\normalsize, rotate around={90:(0,0)}] at (10,12.25) {AFG};
 \node [font=\normalsize] at (12,14.25) {820$\Omega$};
-\node [font=\normalsize, rotate around={-90:(0,0)}] at (13,12.25) {100$\mu$ F};
+\node [font=\normalsize, rotate around={-90:(0,0)}] at (14,12.25) {1$\mu$ F};
 \end{circuitikz}
 }%
 \caption{Circuit Diagram}
@@ -52,18 +52,11 @@ correlate experimental results with hand calculations and simulations.
 \begin{itemize}
     \item Capacitance: $1\mu F$
     \item Resistance: $820\Omega$
-    \item Amplitude of Step Input: 5V 
 \end{itemize}
 
 
-\section{Part A: Step Input (Single Event)}\begin{enumerate}
-
-\item Apply a step input to the RC circuit.
-\item Capture charging and discharging waveforms.
-\item Extract time constant from measurement.
-\item Verify using hand calculations and simulation.
-\end{enumerate}
-
+\section{Part A: Step Input (Single Event)}
+Amplitude of Step Input: 5V 
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.5\linewidth]{IMG_2400.jpeg}
@@ -83,8 +76,23 @@ From Figure1, it can be seen that the potential difference across the capacitor 
 Plugging in the values:
 \large{$$2 = 5(1- e^{-\frac{400\times 10^{-6}}\tau})$$}\\
 \normalsize
-We get $\tau \approx 782 s$, which is in close agreement with our actual $\tau = 820 s$ .
+We get $\tau \approx 782 \mu s$, which is in close agreement with our actual $\tau = 820 \mu s$ .
 \subsection{Spice Simulation}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{main1.png}
+    \caption{Charging Waveform}
+    \label{fig:placeholder}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{main2.png}
+    \caption{Discharging Waveform}
+    \label{fig:placeholder}
+\end{figure}
+
 
 \section{Part B: Pulse Input (Single Event)}
 The pulse input used has amplitude 5V.
@@ -132,9 +140,33 @@ This is in close agreement to the approximately 2.0V seen on the oscilloscope.
 
 Our observations align with the calculations.
 \subsection{Spice Simulation}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{main3.png}
+    \caption{Duty Cycle = $50\%$}
+    \label{fig:placeholder}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{main4.png}
+    \caption{Duty Cycle = $20\%$}
+    \label{fig:placeholder}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{main5.png}
+    \caption{Duty Cycle = $80\%$}
+    \label{fig:placeholder}
+\end{figure}
+
+
+
 \section{Part C: Square-Wave Input (Transient and Steady-State)}
 \subsection{Case 1: RC$ >> $T}
-A square input of amplitude 2.5V and time period $50 \mu s$ is applied to the circuit. 
+A square input of amplitude 2.5V and time period $50 \mu s$ is applied to the circuit. The wave is offset by 2.5V.
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.5\linewidth]{IMG_2410.jpeg}
@@ -149,8 +181,23 @@ A square input of amplitude 2.5V and time period $50 \mu s$ is applied to the ci
     \label{fig:placeholder}
 \end{figure}
 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{main6.png}
+    \caption{Transient Analysis}
+    \label{fig:placeholder}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{main7.png}
+    \caption{Steady State Analysis}
+    \label{fig:placeholder}
+\end{figure}
+
+
 \subsection{Case 2: RC$\approx$T}
-A square input of amplitude 2.5V and time period $820 \mu s$ is applied to the circuit. 
+A square input of amplitude 2.5V and time period $820 \mu s$ is applied to the circuit. The wave is offset by 2.5V.
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.5\linewidth]{IMG_2409.jpeg}
@@ -165,8 +212,23 @@ A square input of amplitude 2.5V and time period $820 \mu s$ is applied to the c
     \label{fig:placeholder}
 \end{figure}
 
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{main8.png}
+    \caption{Transient Analysis}
+    \label{fig:placeholder}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{main9.png}
+    \caption{Steady State Analysis}
+    \label{fig:placeholder}
+\end{figure}
+
+
 \subsection{Case 3: RC$<<$T}
-A square input of amplitude 2.5V and time period $420ms$ is applied to the circuit. 
+A square input of amplitude 2.5V and time period $420ms$ is applied to the circuit. The wave is offset by 2.5V.
 \begin{figure}[H]
     \centering
     \includegraphics[width=0.5\linewidth]{IMG_2413.jpeg}
@@ -180,5 +242,21 @@ A square input of amplitude 2.5V and time period $420ms$ is applied to the circu
     \caption{Steady State Analysis}
     \label{fig:placeholder}
 \end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{main10.png}
+    \caption{Transient Analysis}
+    \label{fig:placeholder}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{main11.png}
+    \caption{Steady State Analysis}
+    \label{fig:placeholder}
+\end{figure}
+
+All Spice simulations align with the digital oscilloscope's readings and hand calculations.
 
 \end{document}

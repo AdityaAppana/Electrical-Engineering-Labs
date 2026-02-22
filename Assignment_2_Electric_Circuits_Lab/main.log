@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.8.13)  31 JAN 2026 16:27
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.8.13)  31 JAN 2026 23:01
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1430,6 +1430,39 @@ LaTeX Warning: Label `fig:placeholder' multiply defined.
 
 LaTeX Warning: Label `fig:placeholder' multiply defined.
 
+
+LaTeX Warning: Label `fig:placeholder' multiply defined.
+
+
+LaTeX Warning: Label `fig:placeholder' multiply defined.
+
+
+LaTeX Warning: Label `fig:placeholder' multiply defined.
+
+
+LaTeX Warning: Label `fig:placeholder' multiply defined.
+
+
+LaTeX Warning: Label `fig:placeholder' multiply defined.
+
+
+LaTeX Warning: Label `fig:placeholder' multiply defined.
+
+
+LaTeX Warning: Label `fig:placeholder' multiply defined.
+
+
+LaTeX Warning: Label `fig:placeholder' multiply defined.
+
+
+LaTeX Warning: Label `fig:placeholder' multiply defined.
+
+
+LaTeX Warning: Label `fig:placeholder' multiply defined.
+
+
+LaTeX Warning: Label `fig:placeholder' multiply defined.
+
 )
 \openout1 = `main.aux'.
 
@@ -1586,117 +1619,185 @@ LaTeX Font Info:    Trying to load font information for TS1+txr on input line 5
 File: ts1txr.fd 2000/12/15 v3.1
 )
 LaTeX Font Info:    Font shape `OT1/txr/b/n' in size <17.28> not available
-(Font)              Font shape `OT1/txr/bx/n' tried instead on input line 59.
+(Font)              Font shape `OT1/txr/bx/n' tried instead on input line 58.
 <IMG_2400.jpeg, id=78, 5733.42pt x 4300.065pt>
 File: IMG_2400.jpeg Graphic file (type jpg)
 <use IMG_2400.jpeg>
-Package pdftex.def Info: IMG_2400.jpeg  used on input line 69.
+Package pdftex.def Info: IMG_2400.jpeg  used on input line 62.
 (pdftex.def)             Requested size: 195.0pt x 146.18715pt.
-
-
-[2 <./IMG_2396.jpeg>]
-<IMG_2401.jpeg, id=90, 5733.42pt x 4300.065pt>
+<IMG_2401.jpeg, id=79, 5733.42pt x 4300.065pt>
 File: IMG_2401.jpeg Graphic file (type jpg)
 <use IMG_2401.jpeg>
-Package pdftex.def Info: IMG_2401.jpeg  used on input line 76.
+Package pdftex.def Info: IMG_2401.jpeg  used on input line 69.
 (pdftex.def)             Requested size: 195.0pt x 146.18715pt.
 
 
-[3 <./IMG_2400.jpeg> <./IMG_2401.jpeg>]
-<IMG_2403.jpeg, id=98, 5733.42pt x 4300.065pt>
+[2 <./IMG_2396.jpeg> <./IMG_2400.jpeg>]
+<main1.png, id=88, 1754.555pt x 987.69pt>
+File: main1.png Graphic file (type png)
+<use main1.png>
+Package pdftex.def Info: main1.png  used on input line 84.
+(pdftex.def)             Requested size: 195.0pt x 109.76147pt.
+
+
+[3 <./IMG_2401.jpeg>]
+<main2.png, id=96, 1754.555pt x 987.69pt>
+File: main2.png Graphic file (type png)
+<use main2.png>
+Package pdftex.def Info: main2.png  used on input line 91.
+(pdftex.def)             Requested size: 195.0pt x 109.76147pt.
+<IMG_2403.jpeg, id=97, 5733.42pt x 4300.065pt>
 File: IMG_2403.jpeg Graphic file (type jpg)
 <use IMG_2403.jpeg>
-Package pdftex.def Info: IMG_2403.jpeg  used on input line 93.
+Package pdftex.def Info: IMG_2403.jpeg  used on input line 101.
 (pdftex.def)             Requested size: 195.0pt x 146.18715pt.
-<IMG_2405.jpeg, id=99, 5733.42pt x 4300.065pt>
+
+
+[4 <./main1.png> <./main2.png>]
+<IMG_2405.jpeg, id=106, 5733.42pt x 4300.065pt>
 File: IMG_2405.jpeg Graphic file (type jpg)
 <use IMG_2405.jpeg>
-Package pdftex.def Info: IMG_2405.jpeg  used on input line 107.
+Package pdftex.def Info: IMG_2405.jpeg  used on input line 115.
 (pdftex.def)             Requested size: 195.0pt x 146.18715pt.
 
 
-[4 <./IMG_2403.jpeg>]
-<IMG_2406.jpeg, id=105, 5733.42pt x 4300.065pt>
+[5 <./IMG_2403.jpeg> <./IMG_2405.jpeg>]
+<IMG_2406.jpeg, id=113, 5733.42pt x 4300.065pt>
 File: IMG_2406.jpeg Graphic file (type jpg)
 <use IMG_2406.jpeg>
-Package pdftex.def Info: IMG_2406.jpeg  used on input line 121.
+Package pdftex.def Info: IMG_2406.jpeg  used on input line 129.
 (pdftex.def)             Requested size: 195.0pt x 146.18715pt.
 
 
-[5 <./IMG_2405.jpeg> <./IMG_2406.jpeg>]
-Overfull \hbox (6.3683pt too wide) in paragraph at lines 135--135
+[6 <./IMG_2406.jpeg>]
+<main3.png, id=119, 1754.555pt x 987.69pt>
+File: main3.png Graphic file (type png)
+<use main3.png>
+Package pdftex.def Info: main3.png  used on input line 146.
+(pdftex.def)             Requested size: 195.0pt x 109.76147pt.
+<main4.png, id=120, 1754.555pt x 987.69pt>
+File: main4.png Graphic file (type png)
+<use main4.png>
+Package pdftex.def Info: main4.png  used on input line 153.
+(pdftex.def)             Requested size: 195.0pt x 109.76147pt.
+<main5.png, id=121, 1754.555pt x 987.69pt>
+File: main5.png Graphic file (type png)
+<use main5.png>
+Package pdftex.def Info: main5.png  used on input line 160.
+(pdftex.def)             Requested size: 195.0pt x 109.76147pt.
+
+Overfull \hbox (6.3683pt too wide) in paragraph at lines 167--167
 []\OT1/txr/bx/n/17.28 Part C: Square-Wave In-put (Tran-sient and Steady-
  []
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 136.
+(hyperref)                removing `math shift' on input line 168.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 136.
+(hyperref)                removing `math shift' on input line 168.
 
-<IMG_2410.jpeg, id=112, 5733.42pt x 4300.065pt>
+<IMG_2410.jpeg, id=122, 5733.42pt x 4300.065pt>
 File: IMG_2410.jpeg Graphic file (type jpg)
 <use IMG_2410.jpeg>
-Package pdftex.def Info: IMG_2410.jpeg  used on input line 140.
+Package pdftex.def Info: IMG_2410.jpeg  used on input line 172.
 (pdftex.def)             Requested size: 195.0pt x 146.18715pt.
-<IMG_2411.jpeg, id=113, 5733.42pt x 4300.065pt>
+
+
+[7 <./main3.png> <./main4.png> <./main5.png>]
+<IMG_2411.jpeg, id=134, 5733.42pt x 4300.065pt>
 File: IMG_2411.jpeg Graphic file (type jpg)
 <use IMG_2411.jpeg>
-Package pdftex.def Info: IMG_2411.jpeg  used on input line 147.
+Package pdftex.def Info: IMG_2411.jpeg  used on input line 179.
 (pdftex.def)             Requested size: 195.0pt x 146.18715pt.
+<main6.png, id=135, 1754.555pt x 987.69pt>
+File: main6.png Graphic file (type png)
+<use main6.png>
+Package pdftex.def Info: main6.png  used on input line 186.
+(pdftex.def)             Requested size: 195.0pt x 109.76147pt.
 
 
-[6 <./IMG_2410.jpeg>]
+[8 <./IMG_2410.jpeg> <./IMG_2411.jpeg>]
+<main7.png, id=142, 1754.555pt x 987.69pt>
+File: main7.png Graphic file (type png)
+<use main7.png>
+Package pdftex.def Info: main7.png  used on input line 193.
+(pdftex.def)             Requested size: 195.0pt x 109.76147pt.
+
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 152.
+(hyperref)                removing `math shift' on input line 199.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `\approx' on input line 152.
+(hyperref)                removing `\approx' on input line 199.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 152.
+(hyperref)                removing `math shift' on input line 199.
 
-<IMG_2409.jpeg, id=119, 5733.42pt x 4300.065pt>
+<IMG_2409.jpeg, id=143, 5733.42pt x 4300.065pt>
 File: IMG_2409.jpeg Graphic file (type jpg)
 <use IMG_2409.jpeg>
-Package pdftex.def Info: IMG_2409.jpeg  used on input line 156.
+Package pdftex.def Info: IMG_2409.jpeg  used on input line 203.
 (pdftex.def)             Requested size: 195.0pt x 146.18715pt.
-<IMG_2408.jpeg, id=120, 5733.42pt x 4300.065pt>
+<IMG_2408.jpeg, id=144, 5733.42pt x 4300.065pt>
 File: IMG_2408.jpeg Graphic file (type jpg)
 <use IMG_2408.jpeg>
-Package pdftex.def Info: IMG_2408.jpeg  used on input line 163.
+Package pdftex.def Info: IMG_2408.jpeg  used on input line 210.
 (pdftex.def)             Requested size: 195.0pt x 146.18715pt.
 
 
-[7 <./IMG_2411.jpeg> <./IMG_2409.jpeg>]
+[9 <./main6.png> <./main7.png> <./IMG_2409.jpeg>]
+<main8.png, id=154, 1754.555pt x 987.69pt>
+File: main8.png Graphic file (type png)
+<use main8.png>
+Package pdftex.def Info: main8.png  used on input line 217.
+(pdftex.def)             Requested size: 195.0pt x 109.76147pt.
+<main9.png, id=155, 1746.525pt x 998.73125pt>
+File: main9.png Graphic file (type png)
+<use main9.png>
+Package pdftex.def Info: main9.png  used on input line 224.
+(pdftex.def)             Requested size: 195.0pt x 111.50662pt.
+
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 168.
+(hyperref)                removing `math shift' on input line 230.
 
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
-(hyperref)                removing `math shift' on input line 168.
+(hyperref)                removing `math shift' on input line 230.
 
-<IMG_2413.jpeg, id=128, 5733.42pt x 4300.065pt>
+<IMG_2413.jpeg, id=156, 5733.42pt x 4300.065pt>
 File: IMG_2413.jpeg Graphic file (type jpg)
 <use IMG_2413.jpeg>
-Package pdftex.def Info: IMG_2413.jpeg  used on input line 172.
+Package pdftex.def Info: IMG_2413.jpeg  used on input line 234.
 (pdftex.def)             Requested size: 195.0pt x 146.18715pt.
-<IMG_2414.jpeg, id=129, 5733.42pt x 4300.065pt>
+
+
+[10 <./IMG_2408.jpeg> <./main8.png> <./main9.png>]
+<IMG_2414.jpeg, id=166, 5733.42pt x 4300.065pt>
 File: IMG_2414.jpeg Graphic file (type jpg)
 <use IMG_2414.jpeg>
-Package pdftex.def Info: IMG_2414.jpeg  used on input line 179.
+Package pdftex.def Info: IMG_2414.jpeg  used on input line 241.
 (pdftex.def)             Requested size: 195.0pt x 146.18715pt.
+<main10.png, id=167, 1754.555pt x 987.69pt>
+File: main10.png Graphic file (type png)
+<use main10.png>
+Package pdftex.def Info: main10.png  used on input line 248.
+(pdftex.def)             Requested size: 195.0pt x 109.76147pt.
 
 
-[8 <./IMG_2408.jpeg> <./IMG_2413.jpeg>]
+[11 <./IMG_2413.jpeg> <./IMG_2414.jpeg>]
+<main11.png, id=174, 1754.555pt x 987.69pt>
+File: main11.png Graphic file (type png)
+<use main11.png>
+Package pdftex.def Info: main11.png  used on input line 255.
+(pdftex.def)             Requested size: 195.0pt x 109.76147pt.
 
-[9 <./IMG_2414.jpeg>] (./main.aux)
+
+[12 <./main10.png> <./main11.png>] (./main.aux)
  ***********
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2020/03/25>
@@ -1709,13 +1810,13 @@ Package rerunfilecheck Info: File `main.out' has not changed.
 (rerunfilecheck)             Checksum: EF70E7E55A6041C9F98FA684B3C4850D;1615.
  ) 
 Here is how much of TeX's memory you used:
- 53350 strings out of 473190
- 1281422 string characters out of 5715800
- 1848927 words of memory out of 5000000
- 75793 multiletter control sequences out of 15000+600000
+ 53433 strings out of 473190
+ 1282733 string characters out of 5715800
+ 1848930 words of memory out of 5000000
+ 75866 multiletter control sequences out of 15000+600000
  606106 words of font info for 153 fonts, out of 8000000 for 9000
  1144 hyphenation exceptions out of 8191
- 99i,10n,109p,1194b,1033s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 99i,10n,109p,1194b,1050s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/txfonts/rtcxr.pfb></us
 r/local/texlive/2025/texmf-dist/fonts/type1/public/txfonts/rtxmi.pfb></usr/loca
 l/texlive/2025/texmf-dist/fonts/type1/public/txfonts/rtxr.pfb></usr/local/texli
@@ -1723,10 +1824,10 @@ ve/2025/texmf-dist/fonts/type1/public/txfonts/txsy.pfb></usr/local/texlive/2025
 /texmf-dist/fonts/type1/urw/times/utmb8a.pfb></usr/local/texlive/2025/texmf-dis
 t/fonts/type1/urw/times/utmr8a.pfb></usr/local/texlive/2025/texmf-dist/fonts/ty
 pe1/urw/times/utmri8a.pfb>
-Output written on main.pdf (9 pages, 56316588 bytes).
+Output written on main.pdf (12 pages, 56721091 bytes).
 PDF statistics:
- 183 PDF objects out of 1000 (max. 8388607)
- 128 compressed objects within 2 object streams
- 36 named destinations out of 1000 (max. 500000)
- 241 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 229 PDF objects out of 1000 (max. 8388607)
+ 149 compressed objects within 2 object streams
+ 46 named destinations out of 1000 (max. 500000)
+ 296 words of extra memory for PDF output out of 10000 (max. 10000000)
 
