@@ -1,2 +1,2 @@
-# Electrical-Engineering-Labs-Semester1&2
-Repository containing all assignments related to labs during the year 2026.
+# Electrical-Engineering-Labs
+Repository containing all assignments related to labs during the spring semester of 2026.
